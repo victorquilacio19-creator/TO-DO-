@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+
+		<!-- Application Type -->
+		<OutputType>Exe</OutputType>
+
+		<!-- FIXED FRAMEWORK -->
+		<TargetFramework>net8.0</TargetFramework>
+
+		<!-- Project Info -->
+		<RootNamespace>NexaBank</RootNamespace>
+		<AssemblyName>NexaBank</AssemblyName>
+
+		<!-- C# Settings -->
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>disable</ImplicitUsings>
+		<AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+
+	</PropertyGroup>
+
+</Project>
+
+
